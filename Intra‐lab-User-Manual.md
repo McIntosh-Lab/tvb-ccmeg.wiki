@@ -19,7 +19,7 @@ The parcellations created by the FreeSurfer analysis are stored in `~/projects/d
 ## Setting up the pipeline directory
 This data needs to be moved into a `/_Data` directory inside of the pipelines parent directory.
 
-<pre> cd ~/scratch/
+<pre>cd ~/scratch/
 git clone <insert https URL>
 cd tvb-ccmeg </pre>
 
@@ -27,8 +27,8 @@ Once inside the parent directory of the git repository, ALL of the following ins
 
 Use the following code block to create the appropriate directory structure and copy the apptainer file, the MEG raw data and the FreeSurfer parcellations:
 
-`cp ~/projects/def-rmcintos/data-sets/meg_environment.sif`
-`sbatch ./batch_scripts/submit_transfer_file_job.sh`  
+<pre>cp ~/projects/def-rmcintos/data-sets/meg_environment.sif
+sbatch ./batch_scripts/submit_transfer_file_job.sh</pre>
 
 If you want to re-run the FreeSurfer analysis then uncomment line 20 of `./batch_scripts/submit_transfer_file_job.sh` and comment line 25. This will copy the raw MRI data and you will then need to run the FreeSurfer pipeline.
 
@@ -49,6 +49,6 @@ Once the data is loaded, the pipeline can be run using the batch script `./batch
 
 To submit the job ensure that the working directory is the git repository's parent directory and use the following code:
 
-`./batch_scripts/submit_beamformer_subjects.sh meg_environment.sif ./tvb-ccmeg/pipeline_rest_beamformer.py ./batch_scripts/subject_list.txt`
+<pre>./batch_scripts/submit_beamformer_subjects.sh meg_environment.sif ./tvb-ccmeg/pipeline_rest_beamformer.py ./batch_scripts/subject_list.txt</pre>
 
 This will create the processed MEG data files in `./_Data/processed_meg/`.
