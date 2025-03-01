@@ -7,16 +7,16 @@ This repository contains code that:
 * Uses freesurfer to create parcellated structural MRI data
 * extracts window of resting state data and cleans it using a bandpass and notch filter as well as either SSP or ICA motion correction.
 * Projects data from sensor to source space using either a volumetric
-* * Optionally parcellates the source level data
+    * Optionally parcellates the source level data
 
 ## Dependencies
 
 The dependencies for this analysis are as follows. (For in lab instructions please go to [[Intra‐lab User Manual]])
 * mne (latest)
-* * If using the cedar preinstalled mne wheel the additional dependencies are:
-* * * nibabel (latest)
-* * * sklearn (latest)
-* * * python-picard (latest)
+ * If using the cedar preinstalled mne wheel the additional dependencies are:
+ * nibabel (latest)
+ * sklearn (latest)
+ * python-picard (latest)
 
 The scripts were run in python 3.11.4 for publication. They may work with other versions of python but are not guaranteed to function correctly.
 
