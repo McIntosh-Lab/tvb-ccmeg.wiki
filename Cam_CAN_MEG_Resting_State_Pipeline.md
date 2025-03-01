@@ -11,7 +11,7 @@ This repository contains code that:
 
 ## Dependencies
 
-The dependencies for this analysis are as follows. (For in lab instructions please go to [[Intra‐lab User Manual]])
+The dependencies for this analysis are as follows. (For in lab instructions please go to [[Running on Digital Research Alliance of Canada's Infrastructure]])
 * mne (latest)
     * If using the cedar preinstalled mne wheel the additional dependencies are:
         * nibabel (latest)
@@ -20,5 +20,5 @@ The dependencies for this analysis are as follows. (For in lab instructions plea
 
 The scripts were run in python 3.11.4 for publication. They may work with other versions of python but are not guaranteed to function correctly.
 
-For users from McIntosh Lab (with appropriate Cedar permissions), please refer here: [[Intra‐lab User Manual]]<br>
-For users from other labs, please refer here: [[Non‐Lab User Manual]]
+For users from McIntosh Lab (with appropriate Cedar permissions), please refer here: [[Running on Digital Research Alliance of Canada's Infrastructure]]<br>
+For users from other labs, please refer here: [[Running on General Linux Systems]]
