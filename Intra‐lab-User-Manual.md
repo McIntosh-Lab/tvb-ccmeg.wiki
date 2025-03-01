@@ -35,12 +35,12 @@ If you want to re-run the FreeSurfer analysis then uncomment line 20 of `./batch
 ## Running the FreeSurfer pipeline (optional)
 To run the FreeSurfer pipeline use the following code blocks:
 
-`sbatch ./freesurfer_scripts/freesurfer_script.sh`
+<pre>sbatch ./freesurfer_scripts/freesurfer_script.sh</pre>
 
 Once this job is completed then run:
 
-`sbatch ./freesurfer_scripts/freesurfer_run_sub-CC320022.sh`
-`sbatch ./freesurfer_scripts/freesurfer_run_sub-CC721704.sh`
+<pre>sbatch ./freesurfer_scripts/freesurfer_run_sub-CC320022.sh
+sbatch ./freesurfer_scripts/freesurfer_run_sub-CC721704.sh</pre>
 
 ## Running the MEG pipeline
 There are two booleans in `./tvb-ccmeg/pipeline_rest_beamformer.py` that should be considered prior to running the script that control the use of ICA vs. SSP for motion correction (line 57) and surface mesh vs. volumetric beamformers (line 61). The defaults reflect the settings used to create the processed MEG data stored in _**"UPDATE PATH WHEN KNOWN"**_.
