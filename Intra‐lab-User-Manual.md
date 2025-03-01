@@ -19,9 +19,9 @@ The parcellations created by the FreeSurfer analysis are stored in `~/projects/d
 ## Setting up the pipeline directory
 This data needs to be moved into a `/_Data` directory inside of the pipelines parent directory.
 
-`cd ~/scratch/ \newline
-git clone <insert https URL> \newline
-cd tvb-ccmeg`
+<pre> cd ~/scratch/
+git clone <insert https URL>
+cd tvb-ccmeg </pre>
 
 Once inside the parent directory of the git repository, ALL of the following instructions are to be run from this directory. As the batch scripts require a specific directory structure
 
