@@ -20,5 +20,5 @@ The dependencies for this analysis are as follows. (For in lab instructions plea
 
 The scripts were run in python 3.11.4 for publication. They may work with other versions of python but are not guaranteed to function correctly.
 
-For users from McIntosh Lab (with appropriate Cedar permissions), please refer here: [[Running on Digital Research Alliance of Canada's Infrastructure]]<br>
-For users from other labs, please refer here: [[Running on General Linux Systems]]
+For users from McIntosh Lab or those with DRA allocations, please refer here: [[Running on Digital Research Alliance of Canada's Infrastructure]]<br>
+For other users, please refer here: [[Running on General Linux Systems]]
