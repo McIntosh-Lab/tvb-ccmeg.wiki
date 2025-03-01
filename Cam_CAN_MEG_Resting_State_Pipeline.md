@@ -11,7 +11,7 @@ This repository contains code that:
 
 ## Dependencies
 
-The dependencies for this analysis are as follows. (For in lab instructions please go to intra-lab manual)
+The dependencies for this analysis are as follows. (For in lab instructions please go to [[Intra‐lab User Manual]])
 * mne (latest)
 * * If using the cedar preinstalled mne wheel the additional dependencies are:
 * * * nibabel (latest)
