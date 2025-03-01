@@ -13,10 +13,10 @@ This repository contains code that:
 
 The dependencies for this analysis are as follows. (For in lab instructions please go to [[Intra‐lab User Manual]])
 * mne (latest)
- * If using the cedar preinstalled mne wheel the additional dependencies are:
- * nibabel (latest)
- * sklearn (latest)
- * python-picard (latest)
+    * If using the cedar preinstalled mne wheel the additional dependencies are:
+        * nibabel (latest)
+        * sklearn (latest)
+        * python-picard (latest)
 
 The scripts were run in python 3.11.4 for publication. They may work with other versions of python but are not guaranteed to function correctly.
 
