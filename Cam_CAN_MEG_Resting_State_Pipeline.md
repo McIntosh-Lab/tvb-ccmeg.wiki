@@ -19,3 +19,6 @@ The dependencies for this analysis are as follows. (For in lab instructions plea
 * * * python-picard (latest)
 
 The scripts were run in python 3.11.4 for publication. They may work with other versions of python but are not guaranteed to function correctly.
+
+For users from McIntosh Lab (with appropriate Cedar permissions), please refer here: [[Intra‐lab User Manual]]
+For users from other labs, please refer here: [[Non‐Lab User Manual]]
