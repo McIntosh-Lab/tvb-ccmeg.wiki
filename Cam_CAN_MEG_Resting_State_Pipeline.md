@@ -22,3 +22,14 @@ The scripts were run in python 3.11.4 for publication. They may work with other 
 
 For users from McIntosh Lab or those with DRA allocations, please refer here: [[Running on Digital Research Alliance of Canada's Infrastructure]]<br>
 For other users, please refer here: [[Running on General Linux Systems]]
+
+
+## Navigation
+- [Home](Cam_CAN_MEG_Resting_State_Pipeline)
+- [Running on Digital Research Alliance of Canada's Infrastructure](Running-on-Digital-Research-Alliance-of-Canada-Infrastructure)
+- [Running on General Linux Systems](Running-on-General-Linux-Systems)
+- [License]
+- [Acknowledgements]
+
+## Direct Links
+- [GitHub Repository](https://github.com/McIntosh-Lab/tvb-ccmeg)
