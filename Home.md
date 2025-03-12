@@ -1,3 +1,5 @@
+# Cam_CAN_MEG_Resting_State_Pipeline
+
 # Welcome to the tvb-ccmeg wiki!
 This repository contains a pipeline to clean and create source localized data for the resting state Cam-CAN MEG dataset. This pipeline was created by Dr. Simon Dobri and developed by Dr. Simon Dobri and Dr. Jack Solomon.
 
