@@ -5,5 +5,5 @@
 - [License]
 - [Acknowledgements]
 
-## External Links
+## Direct Links
 - [GitHub Repository](https://github.com/McIntosh-Lab/tvb-ccmeg)
